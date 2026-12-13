@@ -51,7 +51,7 @@ To run the [TopGEOClaim’s 13-seat reference workflow](https://github.com/topge
 
 **TopGEOClaim Managed Delivery.** We manage the accounts and routing. A separate reviewer checks the draft against its sources and verifies the published page signed out.
 
-The [free hosted website check](https://app.topgeoclaim.com) is separate, closed source and requires sign-in.
+The [free hosted website check](https://app.topgeoclaim.com) is separate, closed source and requires no sign-in.
 
 The website score measures technical readiness. It cannot predict rankings or citations. Engine names are audit targets and channel names show format options. GitHub hosts docs. X is planned.
 
