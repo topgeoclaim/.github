@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1120" height="342" viewBox="0 0 1120 342" role="img" aria-labelledby="title description">
+  <title id="title">TopGEOClaim • SignalOS</title>
+  <desc id="description">Open tools for AI search. An orbit connects a source document with a check mark across a globe.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#17254D"/>
+    </linearGradient>
+    <linearGradient id="arc3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4051A9"/>
+      <stop offset="100%" stop-color="#7B93FF"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1=".7" x2="1" y2=".3">
+      <stop stop-color="#fafaf6"/><stop offset=".43" stop-color="#f4f6fe"/><stop offset="1" stop-color="#e2ebff"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#9aaff9" stop-opacity=".65"/><stop offset="1" stop-color="#adbefa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="water" cx=".29" cy=".2" r=".88">
+      <stop stop-color="#f6fcff"/><stop offset=".55" stop-color="#c1d4ff"/>
+      <stop offset=".85" stop-color="#869ff6"/><stop offset="1" stop-color="#526ad6"/>
+    </radialGradient>
+    <linearGradient id="track" x2="1" y2=".15">
+      <stop stop-color="#253c89"/><stop offset=".5" stop-color="#5773df"/><stop offset="1" stop-color="#29398a"/>
+    </linearGradient>
+    <linearGradient id="tile" x2=".4" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#f0f5ff"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.2" fill="#7d90d7" opacity=".33"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".65" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid"><rect x="416" width="704" height="342" fill="url(#fade)"/></mask>
+    <clipPath id="edges"><rect width="1120" height="342" rx="25"/></clipPath>
+    <clipPath id="sphere"><circle r="122"/></clipPath>
+    <path id="star" d="M0-12Q1-1 12 0Q1 1 0 12Q-1 1-12 0Q-1-1 0-12" fill="#536bd5"/>
+    <g id="node">
+      <circle r="9" fill="#f6fbff"/><circle r="5.5" fill="#3247b1"/>
+    </g>
+    <g id="plate">
+      <rect x="-37" y="-31" width="76" height="76" rx="21" fill="#35479e" opacity=".14"/>
+      <rect x="-38" y="-38" width="76" height="76" rx="21" fill="url(#tile)" stroke="#fff" stroke-width="3"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .signal { animation: pulse 2.2s ease-out 2; transform-origin: 0 0; }
+        @keyframes pulse { from {transform:scale(.45);opacity:.9} to {transform:scale(1.25);opacity:0} }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#edges)">
+    <rect width="1120" height="342" fill="url(#paper)"/>
+    <rect width="1120" height="342" fill="url(#dots)" mask="url(#grid)"/>
+    <g transform="translate(833 171)">
+      <circle r="265" fill="url(#haze)"/>
+      <g fill="none" stroke="#778ed4">
+        <circle r="155" opacity=".5" stroke-dasharray="2 6"/>
+        <circle r="198" opacity=".26"/><circle r="247" opacity=".21"/>
+      </g>
+      <ellipse rx="242" ry="69" transform="rotate(-22)" stroke="url(#track)" stroke-width="2.8" fill="none"/>
+      <circle r="122" fill="url(#water)"/>
+      <!-- Orthographic graticule, tilted toward the viewer. -->
+      <g transform="rotate(17)" clip-path="url(#sphere)" fill="none" stroke="#425bc0" stroke-width="1.55" opacity=".8">
+        <path d="M-128 0Q0 57 128 0 M-128-48Q0 11 128-48 M-128-90Q0-28 128-90 M-128-126Q0-65 128-126
+                 M-128 47Q0 100 128 47 M-128 87Q0 130 128 87 M-117 110Q0 143 117 110"/>
+        <path d="M0-116V122 M0-116C-51-110-61 56-6 126 M0-116C51-110 61 56 6 126
+                 M0-116C-99-109-110 68-23 127 M0-116C99-109 110 68 23 127
+                 M0-116C-135-113-145 79-40 125 M0-116C135-113 145 79 40 125"/>
+      </g>
+      <circle r="122" stroke="#465cc0" stroke-width="1.8" fill="none"/>
+      <g transform="rotate(-22)">
+        <path d="M-240 9A242 69 0 0 0 240 9" stroke="#f0f5ff" stroke-width="9" fill="none" opacity=".95"/>
+        <path d="M-242 0A242 69 0 0 0 242 0" stroke="url(#track)" stroke-width="3.6" fill="none"/>
+        <use xlink:href="#node" x="-97" y="63.2"/>
+        <use xlink:href="#node" x="70" y="66"/>
+        <use xlink:href="#node" x="-192" y="-42"/>
+      </g>
+      <g transform="translate(-196 108) rotate(-10)">
+        <use xlink:href="#plate"/>
+        <path d="M-17-18q0-4 4-4H6l12 12v28q0 4-4 4h-27q-4 0-4-4Z" fill="#dbe5ff" stroke="#3047aa" stroke-width="3.4" stroke-linejoin="round"/>
+        <path d="M5-20v11h11M-8 1H8M-8 10H4" fill="none" stroke="#3047aa" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+      </g>
+      <g transform="translate(190 -105)">
+        <circle r="49" fill="none" stroke="#398a78" stroke-width="2.8" class="signal" opacity="0"/>
+        <g transform="rotate(9)">
+          <use xlink:href="#plate"/>
+          <circle r="24" fill="#126153"/>
+          <path d="M-11 0l8 8L12-8" stroke="#bdffad" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.7"/>
+        </g>
+      </g>
+      <path d="M-50 9Q-9-72 48-42" fill="none" stroke="#334aa8" stroke-width="2.8" stroke-dasharray="5 5"/>
+      <use xlink:href="#node" x="-50" y="9"/>
+      <use xlink:href="#node" x="48" y="-42"/>
+      <use xlink:href="#star" x="-214" y="-97"/>
+      <use xlink:href="#star" x="180" y="81"/>
+      <use xlink:href="#star" transform="translate(209 57) scale(.53)"/>
+    </g>
+    <!-- Brand mark from topgeoclaim/signalos-playbook. -->
+    <g transform="translate(60 59) scale(.097)">
+  <rect width="512" height="512" rx="96" fill="url(#bg3)"/>
+  <rect x="8" y="8" width="496" height="496" rx="88" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="4"/>
+  <path d="M 354 166 A 136 136 0 1 0 392 266 L 268 266"
+        fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 318 118 A 104 104 0 0 1 404 204"
+        fill="none" stroke="url(#arc3)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M 358 84 A 150 150 0 0 1 440 166"
+        fill="none" stroke="url(#arc3)" stroke-opacity="0.6" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="256" cy="264" r="30" fill="#6B85FF"/>
+  <circle cx="256" cy="264" r="12" fill="#FFFFFF"/>
+    </g>
+    <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+      <text x="123" y="94" fill="#1c2951" font-size="30" font-weight="bold" letter-spacing="-1.1">TopGEOClaim</text>
+      <text x="53" y="216" fill="#131e3c" font-size="115" font-weight="bold" letter-spacing="-4.9"
+        textLength="456" lengthAdjust="spacingAndGlyphs">Signal<tspan fill="#4054b5">OS</tspan></text>
+      <text x="59" y="281" fill="#334568" font-size="36" letter-spacing="-.9">Open tools for AI search</text>
+    </g>
+  </g>
+</svg>
