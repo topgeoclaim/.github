@@ -46,7 +46,12 @@
 
 ## Choose who runs the checks
 
-**SignalOS** provides the MIT [Web checker](https://github.com/topgeoclaim/signalos-web) and [CLI and playbook](https://github.com/topgeoclaim/signalos-playbook). Run the workflow yourself or use **TopGEOClaim Managed Delivery** for production, review and publishing. The [free hosted website check](https://app.topgeoclaim.com) is separate, closed source and requires sign-in.
+**Self-Host (MIT + BYOK).** The [Web checker](https://github.com/topgeoclaim/signalos-web) and [CLI](https://github.com/topgeoclaim/signalos-playbook) run seven checks without an AI subscription or model API key.
+To run the [TopGEOClaim’s 13-seat reference workflow](https://github.com/topgeoclaim/signalos-playbook/blob/main/ARCHITECTURE.md#recommended-model-families-by-seat), bring your own provider keys and manage routing, review and corrections.
+
+**TopGEOClaim Managed Delivery.** We manage the accounts and routing. A separate reviewer checks the draft against its sources and verifies the published page signed out.
+
+The [free hosted website check](https://app.topgeoclaim.com) is separate, closed source and requires sign-in.
 
 The website score measures technical readiness. It cannot predict rankings or citations. Engine names are audit targets and channel names show format options. GitHub hosts docs. X is planned.
 
