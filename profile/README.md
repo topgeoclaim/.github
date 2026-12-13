@@ -3,7 +3,7 @@
 **What if your policy says Saturday and the video says Sunday?** Use SignalOS to catch the one-word error before release, then verify the correction on the page buyers see.
 
 <p align="center">
-  <a href="https://app.topgeoclaim.com"><img src="./assets/go-check.svg" width="202" alt="Free Website Check · Hosted · Sign-in required"></a>
+  <a href="https://app.topgeoclaim.com"><img src="./assets/go-check.svg" width="202" alt="Free Website Check · Hosted · No sign-in required"></a>
   <a href="https://github.com/topgeoclaim/signalos-playbook#try-it-in-5-seconds-zero-dependency-cli"><img src="./assets/go-cli.svg" width="202" alt="CLI Quick Start · Run locally · MIT"></a>
   <a href="https://github.com/topgeoclaim/signalos-web"><img src="./assets/go-web.svg" width="202" alt="Web Checker · Open source · MIT"></a>
   <a href="#60-second-explainer"><img src="./assets/go-film.svg" width="202" alt="Watch 60s Explainer · Coming soon"></a>
