@@ -1,63 +1,53 @@
 # Service as a Software · Sell Work, Not Software
 
-**Can a buyer see the fix you approved?** A monitoring dashboard may flag a missing product detail and leave the fix to you. An unchecked AI auto-poster can spread an old claim across several channels. We call the time you spend tracing and correcting it the **AI Trust Tax**.
+**What if your policy says Saturday and the video says Sunday?** Use SignalOS to catch the one-word error before release, then verify the correction on the page buyers see.
 
-**SignalOS** gives developers MIT-licensed tools to check the page before JavaScript runs and a playbook for reviewing changes. With **TopGEOClaim Managed Delivery**, a separate reviewer checks the source before publication and compares the live page with the approved copy while signed out.
+<p align="center">
+  <a href="https://app.topgeoclaim.com"><img src="./assets/go-check.svg" width="202" alt="Free Website Check · Hosted · Sign-in required"></a>
+  <a href="https://github.com/topgeoclaim/signalos-playbook#try-it-in-5-seconds-zero-dependency-cli"><img src="./assets/go-cli.svg" width="202" alt="CLI Quick Start · Run locally · MIT"></a>
+  <a href="https://github.com/topgeoclaim/signalos-web"><img src="./assets/go-web.svg" width="202" alt="Web Checker · Open source · MIT"></a>
+  <a href="#60-second-explainer"><img src="./assets/go-film.svg" width="202" alt="Watch 60s Explainer · Coming soon"></a>
+</p>
 
 <picture>
-  <source media="(max-width: 760px)" srcset="./assets/signalos-ecosystem-overview-mobile.svg">
-  <img src="./assets/signalos-ecosystem-overview.svg" alt="Find missing markup, cite the source, review the exact copy and verify the public page signed out. The MIT projects provide checks and instructions. A team handles approval and publishing. X is draft-only.">
+  <source media="(max-width: 760px)" srcset="./assets/signalos-ecosystem-mobile.svg">
+  <img src="./assets/signalos-ecosystem.svg" alt="A team finds the buyer’s question, cites the source, builds the page, checks the claim independently, publishes the approved files and verifies the public result signed out. Sensitive actions need human approval. X is planned.">
 </picture>
 
-[Read the phone layout](./assets/signalos-ecosystem-overview-mobile.svg) · [Inspect the workflow](https://github.com/topgeoclaim/signalos-playbook/blob/afcaf6d356fc4a80d1da470ae605f5418be0601f/ARCHITECTURE.md)
+[Open the phone layout](./assets/signalos-ecosystem-mobile.svg)
 
-The website score covers seven technical checks. Test answers separately on six engines. Google AI and Bing are two additional targets to consider. GitHub hosts the docs. Choose formats and channels to suit your audience. X is draft-only.
+## 60-second explainer
 
-## What gets fixed after the alert?
+**Coming soon.** Follow the delivery-day example from the original policy to the review. [Inspect the review checklist](https://github.com/topgeoclaim/signalos-playbook/blob/44992b380077b5735a78a33f1c5695a9d9d71bb7/templates/CQA-CHECKLIST.md).
 
-![Typical scope of monitoring, unchecked posting and SignalOS. MIT tools check raw HTML and expose the weights. A team produces visuals, reviews changes and verifies the public result.](./assets/signalos-vs-alternatives.svg)
+## Who catches the error?
 
-*Typical category scope; products vary. A cross means the step is not part of that category's default scope, not that a product fails.*
-
-A dash has the same meaning as a cross. A check identifies the tool, guide or team responsible for that step.
-
-| What can you verify? | Spot gaps · monitoring only | Publish drafts · unchecked AI | Verify the fix · SignalOS |
-| --- | :---: | :---: | --- |
-| Find markup missing before JavaScript runs | — | — | ✓ **MIT tools.** Web and the zero-dependency Python CLI run seven checks and export JSON. |
-| Give buyers a dated source | — | — | ✓ **MIT guide.** The 3-Layer Signal Stack starts with AI Bot Welcome, which checks access. AI Wiki adds a source and date. Zero-Auth Proof checks the live result. |
-| Match chart labels to source data | — | — | ✓ **Team.** Render 2D text in code, optionally over 3D scenes. Check every number against its source. |
-| Catch unsupported claims before release | — | — | ✓ **Team.** Separate writing, [QA](https://github.com/topgeoclaim/signalos-playbook/blob/c5d431ddec2904575afd32c604db854ad9f19c7a/templates/CQA-CHECKLIST.md) and publishing. Lock the reviewed files with SHA-256 so edits trigger another review. |
-| See what a visitor sees | — | — | ✓ **Team.** Open the public URL without cookies and compare the visible copy with the approved version. |
-| Pause sensitive actions for approval | — | — | ✓ **Both.** Four [MIT industry checklists](https://github.com/topgeoclaim/signalos-playbook/blob/c5d431ddec2904575afd32c604db854ad9f19c7a/packs/README.md) flag issues. People approve sensitive actions. |
-| Trace every point in the score | — | — | ✓ **MIT code.** Both projects publish their scoring rules under MIT. Inspect every point in the [Web weights](https://github.com/topgeoclaim/signalos-web#scores). |
-
-One local Web audit of the TopGEOClaim homepage took **under 5 seconds** on 13 Dec 2026, excluding setup and browser time. Other pages can take longer.
-
-[Watch the 18.4-second workflow replay](https://www.linkedin.com/feed/update/urn:li:activity:7537786431411470337/) · [See the 85/100 test case](https://raw.githubusercontent.com/topgeoclaim/signalos-web/de82c648944c5e83fc17ff05d4c2b6234c4d80d8/docs/signalos-web.svg)
-
-*Duration from the approved W2 video pack.*
-
-The video replays a saved run from 12 Dec 2026. The score example is a separate test fixture. Technical readiness cannot predict rankings or citations.
-
-## Keep one verified answer consistent across channels
-
-Use our eight-part workflow to track a claim from its source to the public page. The MIT repositories supply tools and instructions. Your team or TopGEOClaim runs the process.
-
-![Run the audit, apply the three-layer method, render visuals, review the exact files and publish across channels. Check the result signed out and send any discrepancy back for another audit.](./assets/signalos-stack-flow.svg)
-
-| What can go wrong? | How do you fix it? | Who checks the result? |
+| Approach | What you get | Who checks the promise? |
 | --- | --- | --- |
-| 1. A source changes after publication. | **Regular research.** Recheck the source before updating the answer. X monitoring is planned. | Your team checks the source. X posts stay in draft. |
-| 2. A buyer finds an answer with no source. | **3-Layer Signal Stack.** Check access, cite and date the answer, then verify it signed out. | MIT method. Your team fixes and checks the page. |
-| 3. A release drops product markup. | **Technical audit.** Compare JSON reports before and after deployment to spot a missing type or changed site file. | MIT Web and CLI. Your team compares the reports. |
-| 4. A chart shows the wrong number. | **Visual production.** Set labels in code and check the final image or video against the source. | MIT production guide. Your team renders and checks it. |
-| 5. One channel gets an old draft. | **Publishing.** Match each file to its approved hash before posting to the right brand account. | Your publisher or TopGEOClaim checks the file. |
-| 6. The writer misses a mistaken claim. | **Independent QA.** Have a separate reviewer check the exact file against its source. Keep publishing separate. | MIT 11-agent design. Your team assigns an independent reviewer. |
-| 7. A claim needs extra scrutiny. | **Industry review.** Keep brand files separate, use the relevant pack and stop for human approval on sensitive actions. | Four MIT packs. People make the decision. |
-| 8. The page is fixed, but search answers still differ. | **Follow-up audits.** Repeat the same questions across engines and record what changed in a read-only monthly report. | Your team or a managed reviewer records the answers separately. |
+| Monitoring only | An alert about a gap | Your team typically investigates and fixes it. |
+| Unchecked AI posting | A draft can go straight to a channel | A mistake may reach buyers before anyone checks the source. |
+| SignalOS workflow | A reviewed file and a public link to verify | A separate reviewer checks the source before release and the live copy after it. |
 
-## Choose who checks and delivers the work
+<details>
+<summary>Inspect the 8-part workflow details</summary>
 
-| Find gaps in a page | Run your own review | Get a hosted check or managed delivery |
-| --- | --- | --- |
-| [signalos-web](https://github.com/topgeoclaim/signalos-web) · MIT. Self-host the browser checker or use its API. Download the JSON report. | [signalos-playbook](https://github.com/topgeoclaim/signalos-playbook) · MIT. Run the Python CLI. Adapt the 11-agent architecture, operating procedures and industry packs. | [TopGEOClaim’s hosted app](https://app.topgeoclaim.com) offers a free website check. Sign-in is required. The app is closed source and separate from both MIT projects. Managed Delivery covers production, review and publishing. |
+| What could go wrong? | What to check |
+| --- | --- |
+| 1. Delivery days changed. | Reopen the current policy and record the date. |
+| 2. The answer lacks a source. | Check access, cite the policy and verify the public answer. |
+| 3. A release dropped markup. | Compare the Web or CLI JSON reports before and after release. |
+| 4. A slide says Sunday. | Check the text in the final image or video against the policy. |
+| 5. An older file is queued. | Match the file’s SHA-256 fingerprint to the approved version. |
+| 6. The writer missed a change. | Require an independent review before the publisher can proceed. |
+| 7. A claim needs a human decision. | Use the relevant industry checklist and pause for approval. |
+| 8. Search answers still differ. | Repeat the same buyer question separately and record the answers. |
+
+</details>
+
+## Choose who runs the checks
+
+**SignalOS** provides the MIT [Web checker](https://github.com/topgeoclaim/signalos-web) and [CLI and playbook](https://github.com/topgeoclaim/signalos-playbook). Run the workflow yourself or use **TopGEOClaim Managed Delivery** for production, review and publishing. The [free hosted website check](https://app.topgeoclaim.com) is separate, closed source and requires sign-in.
+
+The website score measures technical readiness. It cannot predict rankings or citations. Engine names are audit targets and channel names show format options. GitHub hosts docs. X is planned.
+
+*Third-party trademarks belong to their owners. Nominative fair use only. No affiliation or endorsement.*
